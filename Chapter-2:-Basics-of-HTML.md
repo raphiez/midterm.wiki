@@ -6,7 +6,11 @@ They all come together like this:
 `
 <!DOCTYPE html>
   <html>
-<!DOCTYPE html>
+    <head>
+    </head>
+
+    <body>
+      <!DOCTYPE html>
   <html>
     <head>
       <title>Title of the document</title>
@@ -16,6 +20,7 @@ They all come together like this:
       The content of the document......
     </body>
   </html>
+    </body>
   </html>
 `
 You can include the language of the website in the [html] element:
