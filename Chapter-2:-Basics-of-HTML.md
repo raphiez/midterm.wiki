@@ -31,12 +31,14 @@ The following elements can go inside the <head> element:
 * <script>
 * <noscript>
 For example:
-`<head>
+`
+<head>
   <style> 
     h1 {color:red;}
     p {color:blue;}
   </style>
-</head>`
+</head>
+`
 Last, the The <body> tag defines the document's body as it contains all the contents such as headings, paragraphs, images, hyperlinks, tables, lists, etc.
 `<body>
   <h1>This is a heading</h1>
