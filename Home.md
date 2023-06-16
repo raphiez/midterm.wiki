@@ -1,1 +1,1 @@
-Welcome to the midterm wiki!
+This Wiki is going to talk about the basics of designing a website and how to get started. I picked summarizing this topic because I think these are one of the most important things to know about when it comes to becoming a developer as it can train us to think like a programmer/developer.
