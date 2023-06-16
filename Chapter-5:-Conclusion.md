@@ -1,0 +1,2 @@
+# 5.0 Conclusion
+Now that we've covered all the basics, these can be the foundation to understanding how to design a webpage. All now that's needed is for creativity on how the webpage is going to look like!
