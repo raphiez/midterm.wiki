@@ -1,4 +1,4 @@
-# Chapter 1: Getting Started with Web Design
+# 1.0 Getting Started with Web Design
 In today's digital era, the ability of designing your own personal webpage is undeniably a very important skill. The basic foundations of web development is going to serve as the backbone for creating webpages. These foundations include HTML, CSS, and JavaScript which we'll talk about more on this chapter.
 
 ## 1.1 Basic Knowledge and Foundations of Designing a Website
