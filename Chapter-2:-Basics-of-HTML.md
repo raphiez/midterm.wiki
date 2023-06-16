@@ -1,4 +1,4 @@
-# 2. Basics of HTML
+# 2.0 Basics of HTML
 HTML stands for HyperText-Markup-Language. It is the standard markup language used to structure and present content on the web. In this chapter. we'll talk about the basic knowledge to HTML, the structure of HTML, as well as the HTML tags you need to know. 
 The structure of HTML is mainly composed of the document type declaration [!DOCTYPE], the [html] element, the [head] element, and lastly [body] element.
 They all come together like this:
